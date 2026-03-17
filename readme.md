@@ -44,7 +44,7 @@ This project performs basic arithmetic operations with a clean UI and works smoo
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/suchitrakumar1/CALCULATOR
 ```
 
 2. Open the project folder:
